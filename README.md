@@ -1,16 +1,14 @@
-## Hi there 👋
+# Hi, I'm Sushil
 
-<!--
-**SushiDev144/SushiDev144** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a final-year Chemical Engineering student building web tools for engineering calculations and small businesses.
 
-Here are some ideas to get you started:
+**Current focus**  
+FlowLab, a browser-based tool for converting flow rates between L/min and m³/h.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**What I'm practising**
+
+- Building accessible interfaces with JavaScript, React and TypeScript
+- Designing APIs and modelling orders with Next.js and MySQL
+- Using Three.js to tell the story behind a project
+
+<!-- After your first deployment, replace Current focus with the real demo and repository links. Only list projects that someone can open and test. -->
